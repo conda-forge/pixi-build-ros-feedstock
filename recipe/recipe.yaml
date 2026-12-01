@@ -16,7 +16,7 @@ source:
   sha256: 868154a89954e0e3cd1f943cb04629ece7a877e763c6267e37e14938af754346
 
 build:
-  number: 0
+  number: 1
   script:
     env:
       # Use cmake to build aws-lc-sys, because conda's CFLAGS inject -O2 which
