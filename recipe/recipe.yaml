@@ -4,7 +4,7 @@ schema_version: 1
 context:
   name: pixi-build-ros
   crate_name: pixi_build_ros
-  version: "0.7.7"
+  version: "0.8.0"
 
 package:
   name: ${{ name }}
@@ -13,10 +13,10 @@ package:
 source:
   url: https://github.com/prefix-dev/pixi/archive/refs/tags/${{ name }}-v${{ 
     version }}.tar.gz
-  sha256: 868154a89954e0e3cd1f943cb04629ece7a877e763c6267e37e14938af754346
+  sha256: 60ecb7e4a19fe4b9f6b9b8db446bcb2f33a13f660cc6fa411e6181fd55f481e8
 
 build:
-  number: 1
+  number: 0
   script:
     env:
       # Use cmake to build aws-lc-sys, because conda's CFLAGS inject -O2 which
