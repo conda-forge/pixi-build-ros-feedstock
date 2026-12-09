@@ -4,7 +4,7 @@ schema_version: 1
 context:
   name: pixi-build-ros
   crate_name: pixi_build_ros
-  version: "0.8.0"
+  version: "0.8.1"
 
 package:
   name: ${{ name }}
@@ -13,7 +13,7 @@ package:
 source:
   url: https://github.com/prefix-dev/pixi/archive/refs/tags/${{ name }}-v${{ 
     version }}.tar.gz
-  sha256: 60ecb7e4a19fe4b9f6b9b8db446bcb2f33a13f660cc6fa411e6181fd55f481e8
+  sha256: 63921d7d08f41932fdfd8b0d5d7067a96eac19578d23d8a390e73451cfc872c0
 
 build:
   number: 0
